@@ -92,20 +92,12 @@ export default function ProfileHeader({ onMessage: _onMessage }: ProfileHeaderPr
                     </span>
                 </motion.h1>
 
-                <motion.p
-                    initial={{ opacity: 0, y: 6 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.4, delay: 0.2 }}
-                    className="mt-2 text-[11px] font-medium tracking-wide text-slate-500 dark:text-slate-400"
-                >
-                    Founder of Hi Tech.
-                </motion.p>
                 <motion.nav
                         aria-label="Mạng xã hội"
                         initial={{ opacity: 0, y: 8 }}
                         animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.4, delay: 0.3 }}
-                        className="mt-2 flex flex-wrap items-center justify-center gap-2"
+                        transition={{ duration: 0.4, delay: 0.2 }}
+                        className="mt-3 flex flex-wrap items-center justify-center gap-2"
                 >
                     {featuredSocialLinks.map((link) => (
                         <a
