@@ -98,7 +98,7 @@ export const INITIAL_BLOG_POSTS: DbBlogPost[] = BLOG_POSTS_VI.map((post) => ({
   tags: JSON.stringify(post.tags || []),
   cover_image: post.image || null,
   reading_time: parseInt(post.readTime) || 5,
-  author: post.author || "Kim Đình Phương",
+  author: post.author || "Đình Phương",
   source_type: post.sourceType || "original",
   source_name: post.sourceName || null,
   source_url: post.sourceUrl || null,

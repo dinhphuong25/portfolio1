@@ -164,7 +164,7 @@ async function ensureD1Tables(d1: any) {
           tags TEXT NOT NULL,
           cover_image TEXT,
           reading_time INTEGER DEFAULT 5,
-          author TEXT DEFAULT 'Kim Đình Phương',
+          author TEXT DEFAULT 'Đình Phương',
           source_type TEXT NOT NULL DEFAULT 'curated',
           source_name TEXT,
           source_url TEXT,

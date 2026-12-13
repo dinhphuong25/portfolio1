@@ -47,7 +47,7 @@ CREATE TABLE IF NOT EXISTS blog_posts (
     tags TEXT NOT NULL, -- JSON array of strings: '["AI", "Next.js"]'
     cover_image TEXT,
     reading_time INTEGER DEFAULT 5,
-    author TEXT DEFAULT 'Kim Đình Phương',
+    author TEXT DEFAULT 'Đình Phương',
     source_type TEXT NOT NULL DEFAULT 'curated', -- 'original', 'curated'
     source_name TEXT,
     source_url TEXT,
