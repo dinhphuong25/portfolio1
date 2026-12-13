@@ -7,7 +7,6 @@ import {
   Search,
   Home,
   User,
-  Briefcase,
   FileText,
   Mail,
   Download,
@@ -61,14 +60,6 @@ export default function CommandPalette() {
       action: () => router.push("/about"),
       section: "navigate",
       shortcut: "G A"
-    },
-    {
-      id: "projects",
-      icon: <Briefcase size={18} />,
-      label: { vi: "Dự án", en: "Projects" },
-      action: () => router.push("/projects"),
-      section: "navigate",
-      shortcut: "G P"
     },
     {
       id: "blog",
