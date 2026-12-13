@@ -75,7 +75,7 @@ export default function Sidebar({ isOpen, onClose }: SidebarProps) {
   const navItems: NavItem[] = [
     { label: language === "vi" ? "Tổng quan" : "Overview", icon: <HomeIcon />, href: "/" },
     { label: language === "vi" ? "Bài viết" : "Blog", icon: <BlogIcon />, href: "/blog" },
-    { label: language === "vi" ? "Chia sẻ thủ thuật" : "Guides & Tips", icon: <TipsIcon />, href: "/tips" },
+    { label: language === "vi" ? "Thủ thuật" : "Guides & Tips", icon: <TipsIcon />, href: "/tips" },
     { label: language === "vi" ? "Liên hệ" : "Contact", icon: <ContactIcon />, href: "/contact" },
   ];
 
